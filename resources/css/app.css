@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* Scan seluruh Blade Laravel */
+@source "../views";
+
+/* Scan JavaScript */
+@source "../js";
